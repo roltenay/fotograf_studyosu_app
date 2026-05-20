@@ -4,7 +4,7 @@
 **Öğrenci Adı Soyadı:** Enes Yılmaz
 **Öğrenci Numarası:** 211222000
 
-## 👥 Test Hesap Bilgileri (E-posta + Şifre)
+## Test Hesap Bilgileri (E-posta + Şifre)
 Hocanın ve yardımcı öğretim elemanının projeyi her iki rol için de test edebilmesi adına oluşturulan hesaplar aşağıdadır:
 
 * **Müşteri (Customer) Rolü:**
@@ -14,9 +14,9 @@ Hocanın ve yardımcı öğretim elemanının projeyi her iki rol için de test 
     * E-posta: admin@test.com
     * Şifre: 123456
 
-## 📦 Kullanılan Paketler
+##  Kullanılan Paketler
 * `firebase_core`
 * `firebase_auth`
 * `firebase_database`
 
-## 🎬 Uygulama Ekran Kaydı
+## Uygulama Ekran Kaydı
