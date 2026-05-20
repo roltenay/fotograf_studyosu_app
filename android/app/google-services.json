@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "821105767659",
+    "firebase_url": "https://photostudioapp-5cf53-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "photostudioapp-5cf53",
+    "storage_bucket": "photostudioapp-5cf53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:821105767659:android:6d0cea769011818efcbaae",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtguRUzM14ESXIMKaW_BY0Km-P-eVGUa8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
